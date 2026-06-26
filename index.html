@@ -1,0 +1,456 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AETHER | Brenda Meza Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Hanken+Grotesk:wght@300;400;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#484644",
+                        "tertiary": "#191917",
+                        "on-surface-variant": "#444748",
+                        "on-tertiary-fixed": "#1c1b1a",
+                        "on-tertiary-container": "#979491",
+                        "secondary-fixed-dim": "#c7c6c6",
+                        "on-primary-fixed": "#1b1c1c",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#c8c6c6",
+                        "tertiary-fixed": "#e6e2de",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-error-container": "#93000a",
+                        "on-background": "#1c1b1b",
+                        "tertiary-container": "#2e2d2b",
+                        "on-secondary-container": "#646464",
+                        "surface-dim": "#dcd9d9",
+                        "on-secondary-fixed-variant": "#464747",
+                        "surface-container-low": "#f6f3f2",
+                        "primary-container": "#2d2d2d",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#5f5e5e",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#959494",
+                        "outline-variant": "#c4c7c7",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "surface": "#fcf9f8",
+                        "surface-container": "#f0eded",
+                        "on-primary-fixed-variant": "#474747",
+                        "secondary-container": "#e3e2e2",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#c8c6c6",
+                        "tertiary-fixed-dim": "#c9c6c3",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e5e2e1",
+                        "secondary": "#5e5e5e",
+                        "primary-fixed": "#e4e2e1",
+                        "on-surface": "#1c1b1b",
+                        "outline": "#747878",
+                        "surface-bright": "#fcf9f8",
+                        "surface-container-high": "#eae7e7",
+                        "inverse-on-surface": "#f3f0ef",
+                        "secondary-fixed": "#e3e2e2",
+                        "primary": "#181919",
+                        "background": "#fcf9f8",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#313030"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "32px",
+                        "margin-desktop": "64px",
+                        "section-gap": "128px",
+                        "margin-mobile": "24px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Libre Caslon Text"],
+                        "headline-lg-mobile": ["Libre Caslon Text"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "display-lg": ["Libre Caslon Text"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "headline-lg": ["Libre Caslon Text"],
+                        "body-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "44px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "400"}],
+                        "display-lg": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #fcf9f8;
+            color: #181919;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .reveal-text {
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        }
+        .capsule-mask {
+            border-radius: 9999px;
+            overflow: hidden;
+        }
+        .editorial-line {
+            height: 1px;
+            background: #c4c7c7;
+            width: 0;
+            transition: width 1s cubic-bezier(0.65, 0, 0.35, 1);
+        }
+        .loaded .editorial-line {
+            width: 100%;
+        }
+        .parallax-wrap {
+            perspective: 1000px;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-background loaded">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-xl border-b border-outline-variant/30 flex justify-between items-center px-margin-desktop py-8 w-full mx-auto transition-all duration-500 ease-in-out">
+
+<div class="hidden md:flex items-center gap-10">
+<a class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-primary dark:text-on-primary-fixed border-b border-primary dark:border-on-primary-fixed pb-1" href="#">Work</a>
+<a class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-on-primary-fixed transition-colors duration-300" href="#">Process</a>
+<a class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-on-primary-fixed transition-colors duration-300" href="#">Agents</a>
+<a class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-on-primary-fixed transition-colors duration-300" href="#">About</a>
+</div>
+<button class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-primary px-6 py-2 border border-primary/20 hover:bg-primary hover:text-on-primary transition-all duration-300">
+            Connect
+        </button>
+</nav>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="min-h-[921px] px-margin-desktop flex flex-col justify-center relative transition-all duration-1000 opacity-100">
+<div class="grid grid-cols-12 gap-gutter">
+<div class="col-span-12 md:col-span-10 lg:col-span-8 transition-all duration-1000 opacity-100">
+<div class="mb-6 overflow-hidden">
+<span class="font-label-sm text-label-sm uppercase tracking-[0.4em] text-outline block transform transition-transform duration-700 delay-100" id="hero-subtitle">Design Laboratory 01</span>
+</div>
+<h1 class="font-display-lg text-display-lg mb-12">
+                        Brenda Meza<br>
+<span class="italic font-light">Architecting</span> Intelligence
+                    </h1><p class="font-body-lg text-body-lg text-on-surface-variant max-w-md leading-relaxed mb-12 opacity-80">Pasante de Ingeniería en Tecnologías de la Información con experiencia práctica en desarrollo fullstack, automatización de procesos con n8n, e implementación de agentes IA con Claude API y GPT-4o mini. He trabajado en proyectos desplegados en producción que combinan backend Node.js, frontend React/Next.js y flujos de automatización empresarial, así como en modelado e impresión 3D y entornos de realidad virtual. Proactiva, autodidacta y orientada a resultados.</p>
+</div>
+</div>
+<!-- Asymmetric Hero Visuals -->
+<div class="absolute right-margin-desktop top-1/2 -translate-y-1/2 w-1/3 hidden lg:block">
+<div class="relative w-full aspect-[3/4] capsule-mask grayscale hover:grayscale-0 transition-all duration-1000">
+<img class="w-full h-full object-cover scale-110 hover:scale-100 transition-transform duration-[2000ms]" data-alt="A minimalist architectural photograph of a curved concrete structure meeting a soft, misty sky. The lighting is diffused and ethereal, capturing a high-key light mode aesthetic. The composition is clean with a focus on form and subtle texture, reflecting a sophisticated editorial style. Deep charcoal shadows contrast with the pale stone, creating a serene and premium mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxQKp2RfOMqrY0Mv5VAVxmuJHjmo1i6oLLrpZMu-DFAW8S-xs2PDFYP-_-zkqPsJsfImLi8fR_hoI-IkNHf8j_B8yVBamxWRyx_dhz3TZrPTIqUgeGXPOmKxqb3yAXdd_NWVrOmDP7u8TuZ1dfKc1vU2_tHVb4I9dmg-RIKrlcLZnQwHppC3YGWUhby-s8jrLGmulif8LGw2_jGwZ-zgWYgNXaXlq3SRPxIOSYRxgMBjy38vKA1hcltkCIlNxK-5pYNS27nLxYAds">
+</div>
+<div class="mt-8 flex justify-between items-end">
+<div class="font-label-sm text-label-sm uppercase tracking-widest text-outline">Selected Archive<br>2024 Collection</div>
+<a class="flex items-center gap-4 group" href="#work">
+<span class="font-label-sm text-label-sm uppercase tracking-[0.2em]">Explore Narrative</span>
+<span class="material-symbols-outlined text-sm group-hover:translate-x-2 transition-transform">east</span>
+</a>
+</div>
+</div>
+</section><section class="py-section-gap px-margin-desktop bg-surface border-y border-outline-variant/30 transition-all duration-1000 opacity-100">
+<div class="mb-24">
+<span class="font-label-sm text-label-sm uppercase tracking-[0.4em] text-outline block mb-4">Technical Intelligence</span>
+<h2 class="font-headline-lg text-headline-lg">Skills &amp; Expertise</h2>
+</div>
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Main Skills Grid -->
+<div class="col-span-12 lg:col-span-8 space-y-12 transition-all duration-1000 opacity-100">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="transition-all duration-1000 opacity-100">
+<h4 class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-4 border-b border-primary/10 pb-2">IA &amp; Automatización</h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Claude API, GPT-4o mini, OpenAI API, n8n, Prompt Engineering, LLM Orchestration, Agentes en serie.</p>
+</div>
+<div class="transition-all duration-1000 opacity-100">
+<h4 class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-4 border-b border-primary/10 pb-2">Backend</h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Node.js, Express, Prisma ORM, PostgreSQL, Supabase, Neon, API REST, Webhooks, Python.</p>
+</div>
+<div class="transition-all duration-1000 opacity-100">
+<h4 class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-4 border-b border-primary/10 pb-2">Frontend</h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">React, Next.js, Vite, Tailwind CSS, Figma, UX/UI, Diseño Web.</p>
+</div>
+<div class="transition-all duration-1000 opacity-100">
+<h4 class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-4 border-b border-primary/10 pb-2">DevOps &amp; Herramientas</h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Git, GitHub, Vercel, Railway, Telegram Bot API, WhatsApp Cloud API, Notion, Cursor.</p>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant/30">
+<h4 class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-4">Otros</h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">MySQL, C++, C#, Unity, Blender, Modelado 3D, Redes IP, Cloud Infrastructure, Microsoft, Office 365, Power Platform.</p>
+</div>
+</div>
+<!-- Sidebar: Languages & Certs -->
+<div class="col-span-12 lg:col-span-4 lg:pl-12 border-l border-outline-variant/30 transition-all duration-1000 opacity-100">
+<div class="space-y-12">
+<div>
+<h4 class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-4">Idiomas</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+<span class="font-bold text-on-surface">Español</span> (nativo)<br>
+<span class="font-bold text-on-surface">Inglés B2</span> — TOEFL Nov 2025
+                    </p>
+</div>
+<div>
+<h4 class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-4">Certificaciones</h4>
+<ul class="space-y-4">
+<li class="font-body-md text-body-md text-on-surface-variant leading-snug">TOEFL B2</li>
+<li class="font-body-md text-body-md text-on-surface-variant leading-snug">Cloud Infrastructure Consultant 2025</li>
+<li class="font-body-md text-body-md text-on-surface-variant leading-snug">Técnico en Redes IP 2024</li>
+<li class="font-body-md text-body-md text-on-surface-variant leading-snug">Cableado Estructurado 2024</li>
+<li class="font-body-md text-body-md text-on-surface-variant leading-snug">Técnico Programador 2022</li>
+<li class="font-body-md text-body-md text-on-surface-variant leading-snug">Certificación de Tester</li>
+<li class="font-body-md text-body-md text-on-surface-variant leading-snug">Mantenimiento de equipos</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section><section class="py-section-gap px-margin-desktop bg-surface-container-lowest transition-all duration-1000 opacity-100">
+<div class="mb-24 flex justify-between items-end border-b border-outline-variant/30 pb-8">
+<h2 class="font-headline-lg text-headline-lg">Experiencia Profesional</h2>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest">Career Timeline</span>
+</div>
+</div>
+<div class="space-y-12">
+<!-- Role 1 -->
+<div class="grid grid-cols-12 gap-gutter">
+<div class="col-span-12 md:col-span-4 transition-all duration-1000 opacity-100">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest block mb-2">Junio 2026 — Actualidad</span>
+<h4 class="font-headline-md text-headline-md text-primary">Docente de diplomados de IA</h4>
+<p class="font-body-md text-body-md italic text-on-surface-variant">TopLearning | Freelance</p>
+</div>
+<div class="col-span-12 md:col-span-8 transition-all duration-1000 opacity-100">
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">Impartición de clases de IA de nivel básico a intermedio, para personas que ya están dentro del campo laboral.</p>
+</div>
+</div>
+<div class="h-[1px] w-full bg-outline-variant/30"></div>
+<!-- Role 2 -->
+<div class="grid grid-cols-12 gap-gutter">
+<div class="col-span-12 md:col-span-4 transition-all duration-1000 opacity-100">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest block mb-2">Marzo 2025 — Actualidad</span>
+<h4 class="font-headline-md text-headline-md text-primary">Consultor de Soluciones TI</h4>
+<p class="font-body-md text-body-md italic text-on-surface-variant">SOLINDER (logística) | Híbrido</p>
+</div>
+<div class="col-span-12 md:col-span-8 transition-all duration-1000 opacity-100">
+<ul class="space-y-4">
+<li class="font-body-md text-body-md text-on-surface-variant flex gap-4"><span class="text-primary">—</span> Desarrollo de ERP fullstack (Next.js + Supabase + Vercel) para gestión de operaciones logísticas.</li>
+<li class="font-body-md text-body-md text-on-surface-variant flex gap-4"><span class="text-primary">—</span> Módulos de CRM para clientes y transportistas, generador de propuestas comerciales en PDF.</li>
+<li class="font-body-md text-body-md text-on-surface-variant flex gap-4"><span class="text-primary">—</span> Módulos de Operaciones y Cobranza con esquemas SQL y triggers de comisiones automatizados.</li>
+<li class="font-body-md text-body-md text-on-surface-variant flex gap-4"><span class="text-primary">—</span> Despliegue de sitio web corporativo con integración de formularios de contacto.</li>
+<li class="font-body-md text-body-md text-on-surface-variant flex gap-4"><span class="text-primary">—</span> Desarrollo de agentes de IA y consultoría tecnológica.</li>
+</ul>
+</div>
+</div>
+<div class="h-[1px] w-full bg-outline-variant/30"></div>
+<!-- Role 3 -->
+<div class="grid grid-cols-12 gap-gutter">
+<div class="col-span-12 md:col-span-4 transition-all duration-1000 opacity-100">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest block mb-2">Enero 2026 — Abril 2026</span>
+<h4 class="font-headline-md text-headline-md text-primary">AI Agent Engineer Intern</h4>
+<p class="font-body-md text-body-md italic text-on-surface-variant">Delta Tasker | Remoto</p>
+</div>
+<div class="col-span-12 md:col-span-8 transition-all duration-1000 opacity-100">
+<ul class="space-y-4">
+<li class="font-body-md text-body-md text-on-surface-variant flex gap-4"><span class="text-primary">—</span> Diseño e implementación de arquitectura de agentes IA en serie (Claude API + GPT-4o mini).</li>
+<li class="font-body-md text-body-md text-on-surface-variant flex gap-4"><span class="text-primary">—</span> Desarrollo de plataforma web fullstack (Node.js, Express, Prisma, PostgreSQL, React, Vite).</li>
+<li class="font-body-md text-body-md text-on-surface-variant flex gap-4"><span class="text-primary">—</span> Integración de bot de Telegram y flujos de automatización en n8n (Trello, Google Drive, WhatsApp).</li>
+</ul>
+</div>
+</div>
+<div class="h-[1px] w-full bg-outline-variant/30"></div>
+<!-- Role 4 & 5 -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="transition-all duration-1000 opacity-100">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest block mb-2">2025</span>
+<h4 class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-4 border-b border-primary/10 pb-2">Modelador 3D de prótesis pasante</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Manitas para to2. Modelado de prótesis 3D para niños y procesamiento de PET.</p>
+</div>
+<div class="transition-all duration-1000 opacity-100">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest block mb-2">2024</span>
+<h4 class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-4 border-b border-primary/10 pb-2">IT Intern</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">3G Lorika Forward. Desarrollo de sistema ERP y módulos CRM para gestión logística.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Statement Section -->
+<section class="py-section-gap px-margin-desktop bg-surface-container-low transition-all duration-1000 opacity-100"><div class="mb-24 flex justify-between items-end border-b border-outline-variant/30 pb-8"><h2 class="font-headline-lg text-headline-lg">Proyectos Destacados</h2><div class="text-right"><span class="font-label-sm text-label-sm text-outline uppercase tracking-widest">Research &amp; Development</span></div></div><div class="space-y-12"><div class="grid grid-cols-12 gap-gutter"><div class="col-span-12 md:col-span-4 transition-all duration-1000 opacity-100"><span class="font-label-sm text-label-sm text-outline uppercase tracking-widest block mb-2">2025</span><h4 class="font-headline-md text-headline-md text-primary">Verano de Investigación Delfín</h4><p class="font-body-md text-body-md italic text-on-surface-variant">Universidad Autónoma de Guadalajara</p></div><div class="col-span-12 md:col-span-8 transition-all duration-1000 opacity-100"><ul class="space-y-4"><li class="font-body-md text-body-md text-on-surface-variant flex gap-4"><span class="text-primary">—</span> Creación de entornos de realidad virtual con señales EMG para entrenamiento de pacientes en uso de prótesis mioeléctricas y neurorehabilitación.</li><li class="font-body-md text-body-md text-on-surface-variant flex gap-4"><span class="text-primary">—</span> Desarrollado con Unity y Oculus. Presentado en COTACYT 2025.</li></ul></div></div><div class="h-[1px] w-full bg-outline-variant/30"></div><div class="grid grid-cols-12 gap-gutter"><div class="col-span-12 md:col-span-4 transition-all duration-1000 opacity-100"><span class="font-label-sm text-label-sm text-outline uppercase tracking-widest block mb-2">2026</span><h4 class="font-headline-md text-headline-md text-primary">Sistema de Automatización Empresarial</h4><p class="font-body-md text-body-md italic text-on-surface-variant">con n8n</p></div><div class="col-span-12 md:col-span-8 transition-all duration-1000 opacity-100"><ul class="space-y-4"><li class="font-body-md text-body-md text-on-surface-variant flex gap-4"><span class="text-primary">—</span> Flujos de automatización para clientes empresariales: generador de documentos en Drive, contratos automatizados, mini CRM e integración con WhatsApp Business API y agentes IA.</li><li class="font-body-md text-body-md text-on-surface-variant flex gap-4"><span class="text-primary">—</span> Reducción de procesos manuales de 20-30 minutos por cliente a menos de 30 segundos.</li></ul></div></div><div class="h-[1px] w-full bg-outline-variant/30"></div><div class="grid grid-cols-12 gap-gutter"><div class="col-span-12 md:col-span-4 transition-all duration-1000 opacity-100"><span class="font-label-sm text-label-sm text-outline uppercase tracking-widest block mb-2">2025</span><h4 class="font-headline-md text-headline-md text-primary">Tampico Histórico</h4><p class="font-body-md text-body-md italic text-on-surface-variant">Realidad Mixta</p></div><div class="col-span-12 md:col-span-8 transition-all duration-1000 opacity-100"><ul class="space-y-4"><li class="font-body-md text-body-md text-on-surface-variant flex gap-4"><span class="text-primary">—</span> Entorno de realidad mixta con chatbot IA conversacional para conservación del patrimonio histórico.</li><li class="font-body-md text-body-md text-on-surface-variant flex gap-4"><span class="text-primary">—</span> Presentado en COTACYT 2025.</li></ul></div></div></div></section>
+<!-- Project Grid (Editorial Layout) -->
+<section class="py-section-gap px-margin-desktop bg-surface transition-all duration-1000 opacity-100" id="credentials">
+    <div class="mb-24 flex justify-between items-end border-b border-outline-variant/30 pb-8">
+        <h2 class="font-headline-lg text-headline-lg">Formación y Credenciales</h2>
+        <div class="text-right">
+            <span class="font-label-sm text-label-sm text-outline uppercase tracking-widest">Academic &amp; Professional Background</span>
+        </div>
+    </div>
+
+    <div class="grid grid-cols-12 gap-gutter">
+        <!-- Formación Académica -->
+        <div class="col-span-12 lg:col-span-8 space-y-12 transition-all duration-1000 opacity-100">
+            <div>
+                <h3 class="font-label-sm text-label-sm uppercase tracking-[0.4em] text-primary mb-8 border-b border-primary/10 pb-2">Formación Académica</h3>
+                <div class="space-y-8">
+                    <div class="grid grid-cols-12 gap-4">
+                        <div class="col-span-12 md:col-span-8 transition-all duration-1000 opacity-100">
+                            <h4 class="font-headline-md text-headline-md text-primary">Ingeniería en Tecnologías de la Información</h4>
+                            <p class="font-body-md text-body-md italic text-on-surface-variant">Universidad Politécnica de Altamira</p>
+                        </div>
+                        <div class="col-span-12 md:col-span-4 md:text-right transition-all duration-1000 opacity-100">
+                            <span class="font-label-sm text-label-sm text-outline uppercase tracking-widest">Sept 2022 – Nov 2026</span>
+                            <p class="text-xs text-outline mt-1">Titulación en proceso</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-12 gap-4 pt-8 border-t border-outline-variant/30">
+                        <div class="col-span-12 md:col-span-8 transition-all duration-1000 opacity-100">
+                            <h4 class="font-headline-md text-headline-md text-primary">Técnico Programador</h4>
+                            <p class="font-body-md text-body-md italic text-on-surface-variant">CETIS No. 78</p>
+                        </div>
+                        <div class="col-span-12 md:col-span-4 md:text-right transition-all duration-1000 opacity-100">
+                            <span class="font-label-sm text-label-sm text-outline uppercase tracking-widest">2019 – 2022</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Eventos y Reconocimientos -->
+            <div class="pt-12">
+                <h3 class="font-label-sm text-label-sm uppercase tracking-[0.4em] text-primary mb-8 border-b border-primary/10 pb-2">Eventos y Reconocimientos</h3>
+                <ul class="space-y-6">
+                    <li class="flex gap-4 items-start">
+                        <span class="text-primary font-bold">—</span>
+                        <div>
+                            <span class="font-bold text-on-surface">COTACYT 2025</span>
+                            <p class="font-body-md text-on-surface-variant">Expositora: Conservación Cultural con Realidad Aumentada</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4 items-start">
+                        <span class="text-primary font-bold">—</span>
+                        <div>
+                            <span class="font-bold text-on-surface">Programa Delfín 2025</span>
+                            <p class="font-body-md text-on-surface-variant">Ponencia: HCI para Prótesis Mioeléctricas</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4 items-start">
+                        <span class="text-primary font-bold">—</span>
+                        <div>
+                            <span class="font-bold text-on-surface">ICPC Nacional e Internacional 2023-2024</span>
+                            <p class="font-body-md text-on-surface-variant">Competidora</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4 items-start">
+                        <span class="text-primary font-bold">—</span>
+                        <div>
+                            <span class="font-bold text-on-surface">2º y 3er Foro Nacional de TIC y Sistemas Computacionales</span>
+                            <p class="font-body-md text-on-surface-variant">Participante</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Sidebar: Certificaciones e Idiomas -->
+        <div class="col-span-12 lg:col-span-4 lg:pl-12 border-l border-outline-variant/30 transition-all duration-1000 opacity-100">
+            <div class="space-y-12">
+                <div>
+                    <h4 class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-4">Idiomas</h4>
+                    <p class="font-body-md text-body-md text-on-surface-variant">
+                        <span class="font-bold text-on-surface">Español</span> (nativo)<br>
+                        <span class="font-bold text-on-surface">Inglés B2</span> — TOEFL Nov 2025
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-4">Certificaciones</h4>
+                    <ul class="space-y-4">
+                        <li class="font-body-md text-body-md text-on-surface-variant leading-snug">TOEFL B2</li>
+                        <li class="font-body-md text-body-md text-on-surface-variant leading-snug">Cloud Infrastructure Consultant 2025</li>
+                        <li class="font-body-md text-body-md text-on-surface-variant leading-snug">Técnico en Redes IP 2024</li>
+                        <li class="font-body-md text-body-md text-on-surface-variant leading-snug">Cableado Estructurado 2024</li>
+                        <li class="font-body-md text-body-md text-on-surface-variant leading-snug">Técnico Programador 2022</li>
+                        <li class="font-body-md text-body-md text-on-surface-variant leading-snug">Certificación de Tester</li>
+                        <li class="font-body-md text-body-md text-on-surface-variant leading-snug">Mantenimiento de equipos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Services / Process Bento -->
+<section class="py-section-gap px-margin-desktop transition-all duration-1000 opacity-100">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+
+
+
+</div>
+</section>
+</main>
+<!-- Footer -->
+
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.body.classList.add('loaded');
+            
+            // Subtle scroll reveals
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100');
+                        entry.target.classList.remove('translate-y-10', 'opacity-0');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section, .grid > div').forEach(el => {
+                el.classList.add('transition-all', 'duration-1000', 'translate-y-10', 'opacity-0');
+                observer.observe(el);
+            });
+
+            // Hero animation trigger
+            setTimeout(() => {
+                const sub = document.getElementById('hero-subtitle');
+                if(sub) sub.classList.remove('translate-y-full');
+            }, 300);
+        });
+
+        // Custom Mouse Cursor Effect for "Project" areas (Abstracted)
+        const projects = document.querySelectorAll('.cursor-none-area');
+        projects.forEach(p => {
+            p.addEventListener('mouseenter', () => {
+                // Potential custom cursor logic could go here
+            });
+        });
+    </script>
+
+
+
+
+
+
+
+
+
+
+</body></html>
